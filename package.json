@@ -17,7 +17,9 @@
     "agent-presets",
     "install.mjs",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-MIT",
+    "NOTICE"
   ],
   "dsh": {
     "bundle": {
@@ -40,7 +42,7 @@
     "linux",
     "windows"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "yukitakasama",
   "repository": {
     "type": "git",
